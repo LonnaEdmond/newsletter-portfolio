@@ -40,7 +40,7 @@ export default function App() {
       {/* Sidebar */}
       <div className="w-80 border-r border-[#cfc9bd] flex flex-col h-full overflow-y-auto">
         <div className="p-6 border-b-2 border-[#1a1a1a]">
-          <h1 className="font-serif text-2xl font-bold tracking-tight">Sunbelt Sports</h1>
+          <h1 className="font-serif text-2xl font-bold tracking-tight">Apex Infrastructure</h1>
           <p className="font-mono text-xs text-[#6b6b66] mt-1 tracking-wider uppercase">Email System Gallery</p>
         </div>
 

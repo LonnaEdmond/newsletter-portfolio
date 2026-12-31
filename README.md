@@ -21,3 +21,5 @@ The reporting workflow pulls operational updates, validates the data and populat
 This repository contains the public gallery with sample figures. The [React and TypeScript interface](src/App.tsx) displays the [HTML templates](public). The [template generator](generate-templates.cjs) shows how the layouts are assembled. The live email automation and recipient lists stay private.
 
 [Operations dashboard](https://github.com/LonnaEdmond/portfolio-command-center) · [Python gallery](https://github.com/LonnaEdmond/portfolio-python/tree/main/newsletter)
+
+I built this with AI-assisted coding.

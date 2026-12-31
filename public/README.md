@@ -1,13 +1,13 @@
-# Sunbelt Sports Newsletter System
+# Apex Infrastructure Newsletter System
 
 This folder contains the complete 12-template suite across 3 distinct design variations.
-Every template utilizes inline CSS, table-based layouts, and safe brand colors extracted directly from the Sunbelt Sports logo.
+Every template uses inline CSS, table-based layouts and sample data.
 
 ## System Architecture
 
-Across all variations, the visual system tightly adheres to the logo aesthetics:
+Across all variations, the visual system uses these colors:
 - **Brand Charcoal (`#2A2E33`):** Primary structural borders, main text, heavy headers. 
-- **Brand Green (`#1EAE59`):** Distinctive, vibrant accent color identical to the "S" logo, used sparingly for emphasis, positive deltas, and structural separation.
+- **Brand Green (`#1EAE59`):** Accent color used for emphasis, positive deltas and structural separation.
 - **Backgrounds:** Clean white (`#FFFFFF`) with soft, derived gray canvases (`#F4F5F6`).
 
 All templates are generated using rigid HTML table scaffolding to guarantee safe rendering across Outlook, Gmail, and mobile environments.

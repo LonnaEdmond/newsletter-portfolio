@@ -3,9 +3,9 @@ const path = require('path');
 
 const outputDir = path.join(__dirname, 'public');
 
-// Strict Logo Colors
-const c_dark = "#2A2E33"; // Charcoal from "SUNBELT SPORTS"
-const c_green = "#1EAE59"; // Vibrant green from "S" logo
+// Template colors
+const c_dark = "#2A2E33"; // Charcoal
+const c_green = "#1EAE59"; // Green accent
 const c_white = "#FFFFFF";
 const c_light = "#F4F5F6"; // Derived structural gray
 const c_border = "#DDE2E5"; // Derived boundary gray
@@ -137,7 +137,7 @@ MOVES:
       <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0">
         <tr>
           <td style="padding: 20px 24px; border-right: 1px solid ${c_dark}; width: 60%;">
-            <h1 style="margin: 0; font-size: 24px; font-weight: bold; color: ${c_dark}; text-transform: uppercase; letter-spacing: -0.5px;">SUNBELT SPORTS</h1>
+            <h1 style="margin: 0; font-size: 24px; font-weight: bold; color: ${c_dark}; text-transform: uppercase; letter-spacing: -0.5px;">Apex Infrastructure</h1>
             <p style="margin: 5px 0 0 0; font-size: 12px; color: ${c_dark}; font-family: 'Courier New', Courier, monospace; font-weight: bold;">[ ${data.title.toUpperCase()} ]</p>
           </td>
           <td style="padding: 20px 24px; background-color: ${c_light};" align="right" valign="bottom">
@@ -219,7 +219,7 @@ MOVES:
       <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0">
         <tr>
           <td class="stack">
-            <h1 style="margin: 0; font-size: 28px; font-weight: 800; color: ${c_white}; letter-spacing: -0.5px;">SUNBELT SPORTS</h1>
+            <h1 style="margin: 0; font-size: 28px; font-weight: 800; color: ${c_white}; letter-spacing: -0.5px;">Apex Infrastructure</h1>
             <p style="margin: 4px 0 0 0; font-size: 18px; color: ${c_green}; font-weight: bold;">${data.title}</p>
           </td>
           <td class="stack stack-pad" align="right" valign="top">
@@ -296,7 +296,7 @@ MOVES:
   <!-- MASTHEAD -->
   <tr>
     <td style="padding: 40px 40px 20px 40px; text-align: center;">
-      <p style="margin: 0 0 16px 0; font-size: 11px; text-transform: uppercase; letter-spacing: 3px; color: ${c_green}; font-weight: bold;">SUNBELT SPORTS</p>
+      <p style="margin: 0 0 16px 0; font-size: 11px; text-transform: uppercase; letter-spacing: 3px; color: ${c_green}; font-weight: bold;">Apex Infrastructure</p>
       <h1 style="margin: 0 0 8px 0; font-size: 32px; font-weight: normal; font-family: Georgia, serif; color: ${c_dark};">${data.title}</h1>
       <p style="margin: 0; font-size: 13px; color: #666; font-style: italic; font-family: Georgia, serif;">${data.date}</p>
     </td>
@@ -369,16 +369,16 @@ variations.forEach((v) => {
 });
 
 // Write README
-const readme = `# Sunbelt Sports Newsletter System
+const readme = `# Apex Infrastructure Newsletter System
 
 This folder contains the complete 12-template suite across 3 distinct design variations.
-Every template utilizes inline CSS, table-based layouts, and safe brand colors extracted directly from the Sunbelt Sports logo.
+Every template uses inline CSS, table-based layouts and sample data.
 
 ## System Architecture
 
-Across all variations, the visual system tightly adheres to the logo aesthetics:
+Across all variations, the visual system uses these colors:
 - **Brand Charcoal (\`#2A2E33\`):** Primary structural borders, main text, heavy headers. 
-- **Brand Green (\`#1EAE59\`):** Distinctive, vibrant accent color identical to the "S" logo, used sparingly for emphasis, positive deltas, and structural separation.
+- **Brand Green (\`#1EAE59\`):** Accent color used for emphasis, positive deltas and structural separation.
 - **Backgrounds:** Clean white (\`#FFFFFF\`) with soft, derived gray canvases (\`#F4F5F6\`).
 
 All templates are generated using rigid HTML table scaffolding to guarantee safe rendering across Outlook, Gmail, and mobile environments.
